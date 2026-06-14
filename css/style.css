@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url('../images/Hero_image.jpg') no-repeat center center/cover;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+#explore-btn {
+    background-color: #ff4757;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+#explore-btn:hover {
+    background-color: #e84118;
+}
+
+/* Section Styling */
+h2 {
+    margin: 40px 0 20px;
+    font-size: 2rem;
+    color: #000000;
+}
+
+/* Bestsellers Section */
+.food-card.baestseller {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 15px; 
+    background: #ffffff; 
+}
+
+.food-card.bestseller h3 {
+    padding-left: 10px ;
+    padding-right: 15px;
+    margin-top: 12px; 
+    margin-bottom: 0px;
+    margin-left: 5px; 
+    font-size: 1.50rem;
+    font-weight: 600;
+    color: #2d3436;
+    line-height: 1.4;
+}
+
+.food-card.bestseller .price {
+    padding: 0px 15px; 
+    margin-bottom: 10px; 
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #2ed573;
+}
+
+/* Menu Grid Layout */
+.menu-grid {
+    display: grid;
+    grid-auto-flow:column;
+    grid-auto-columns: minmax(220px, 1fr);
+    gap: 15px;
+    overflow-x: auto;
+    padding: 15px 5px;
+    scroll-behavior: smooth;
+}
+.menu-grid::-webkit-scrollbar {
+    height: 6px;
+}
+
+.menu-grid::-webkit-scrollbar-thumb {
+    background-color: #ced6e0;
+    border-radius: 10px;
+}
+
+/* Food Card Design */
+.food-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+    position: relative;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 10px;
+}
+
+.category {
+    font-size: 0.8rem;
+    color: #ff4757;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.food-card h3 {
+    margin: 5px 0 10px;
+    font-size: 1.3rem;
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #2ed573;
+    margin-bottom: 15px;
+}
+/* 
+Badges and Buttons
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #ffa502;
+    color: white;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    border-radius: 5px;
+    font-weight: bold;
+} */
+
+.buy-btn, .sold-out-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buy-btn {
+    background-color: #2ed573;
+    color: white;
+}
+
+.buy-btn:hover {
+    background-color: #26af5f;
+}
+
+.sold-out-btn {
+    background-color: #ced6e0;
+    color: #747d8c;
+    cursor: not-allowed;
+}
+
+.stock-dots {
+    font-size: 0.8rem;
+    margin-top: 10px;
+    color: #747d8c;
+}
+
+/* Modal Styling */
+.modal {
+    display: none; 
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    max-width: 400px;
+    width: 90%;
+    animation: fadeIn 0.4s ease;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px; right: 15px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+@keyframes fadeIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
